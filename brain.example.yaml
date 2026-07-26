@@ -1,0 +1,28 @@
+brain_name: Example Second Brain
+schema_version: "0.1"
+okf_version: "0.2"
+
+owner:
+  id: human:owner
+  display_name: Replace Me
+
+organization:
+  name: Replace Me
+  industry: Replace Me
+
+assistant:
+  default_mode: advisory
+  explain_recommendations: true
+  cite_brain_sources: true
+  distinguish_inference: true
+
+governance:
+  default_sensitivity: internal
+  require_review_for_identity_changes: true
+  require_review_for_policy_changes: true
+  require_review_for_external_actions: true
+
+review:
+  weekly_review_day: friday
+  preference_review_days: 180
+  strategy_review_days: 90
